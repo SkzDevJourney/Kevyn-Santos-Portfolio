@@ -1,0 +1,192 @@
+/*Formatação Geral*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*Header*/
+
+#header {
+    background-color: #474747;
+    text-align: center;
+}
+
+#logo {
+  background-color: #474747;
+  padding: 30px;
+}
+
+#menu {
+  background-color: #2a2a2a;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.aba {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  margin-right: 10px;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.aba:hover {
+  background-color: #ddd;
+}
+
+.aba.ativa {
+  background-color: #ccc; /* Aba ativa cinza */
+  font-weight: bold;
+}
+
+
+
+/*Conteudo*/
+
+main {
+    border: solid 1px;
+    padding: 40px;
+    max-width: 920px;  
+    margin: 20px auto;     
+    background-color: #ffffff;
+    border-radius: 8px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+#formacao { 
+    margin-left: 40px;      
+    padding-left: 20px;   
+    font-size: 18px;        
+    max-width: 80%;    
+    margin: 0 auto;    
+}
+
+h2 {
+    text-align: center;
+    
+}
+
+p {
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+    font-size: 18px;
+    
+}
+
+#textoContato {
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#afinidade ul{
+    padding: 15px 30px;
+    font-size: 18px;
+}
+#afinidade h3{
+    padding-left: 15px;
+}
+
+
+/*Formulário*/
+
+#formContato {
+  display: block;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+#formContato label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#formContato input,
+#formContato textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+#formContato button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#formContato .error {
+  color: red;
+  font-size: 0.9em;
+}
+
+#formContato .success {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+/*Darkmode*/
+
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark-mode main {
+  background-color: #1e1e1e;
+  border-color: #444;
+}
+
+body.dark-mode #logo {
+  background-color: #1e1e1e;
+}
+
+body.dark-mode #menu {
+  background-color: #2a2a2a;
+}
+
+body.dark-mode .aba {
+  background-color: #333;
+  color: #f0f0f0;
+}
+
+body.dark-mode .aba:hover {
+  background-color: #555;
+}
+
+body.dark-mode .aba.ativa {
+  background-color: #777;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: #2e2e2e;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+body.dark-mode label{
+    color: black;
+}
+
+body.dark-mode button {
+  background-color: #444;
+  color: white;
+}
+
+#toggleDarkMode {
+  margin-left: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
